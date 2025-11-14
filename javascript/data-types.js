@@ -1,5 +1,8 @@
 // Data types - ma'limot turlari
 //primitive types va reference(object) types
+
+const { Children } = require("react");
+
 //  * 1. number
 let myFavouriteNumber = 7;
 console.log(myFavouriteNumber);
@@ -69,5 +72,5 @@ console.log(nums, typeof nums);
 function addNumbers(a, b) {
   return a + b;
 }
-console.log(addNumbers(1, 5)); //6
-console.log(typeof addNumbers); //function
+console.log(addNumbers(12, 45));
+console.log(typeof addNumbers);
